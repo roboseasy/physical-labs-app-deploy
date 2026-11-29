@@ -1,3 +1,32 @@
+# Physical Labs v0.6.0-0.2.3 (Linux) — 2026-11-30
+
+### 새 기능
+- **Dual SO-102 팔로워 보정 값 표** — 캘리브레이션 탭 › follower arms 에서 로봇(Pi) 안에 저장된 팔로워 보정 값(drive_mode · homing_offset · range)을 팔마다 읽고 고칩니다.
+  - homing_offset · range 를 고치면 모터에도 씁니다. 호스트가 켜져 있으면 팔을 받쳤는지 묻고 잠시 멈춥니다.
+  - 모터 쓰기가 실패하면 파일은 그대로 둡니다.
+
+### 수정
+- 캘리브레이션 탭의 "저장된 캘리브레이션" 표에서 1 · 5 · 6번 모터의 drive_mode 를 1 로 바꿔도 텔레오퍼레이션 방향이 바뀌지 않던 것 (SO-102 · SO-101 · Dual SO-102 리더). 이제 그 관절이 거울 방향으로 움직입니다.
+- Dual SO-102 — 새 로봇을 저장한 직후 [로봇 설정] 의 [▶ 호스트 실행] 이 `EOFError` 로 실패하던 것 (텔레옵 탭에서는 됐습니다).
+
+> ⚠️ 예전에 보정 표에서 drive_mode 를 1 로 바꿔 둔 관절이 있으면, 이번 판부터 그 관절이 반대로 움직입니다. 원하지 않으면 0 으로 되돌리세요.
+> ⚠️ Dual SO-102 는 [로봇 설정] 의 거울 모드 칸과 리더 drive_mode 를 함께 켜면 두 번 뒤집혀 원래대로 돌아갑니다. 둘 중 하나만 쓰세요.
+
+### 설치
+```bash
+wget https://github.com/roboseasy/physical-labs-app-deploy/releases/download/v0.6.0-0.2.3/physical-labs_0.6.0-0.2.3_amd64.deb
+sudo apt install ./physical-labs_0.6.0-0.2.3_amd64.deb
+```
+SHA256: `8e97f5b910f85b7970e5acdbf5db29d815426b14e38d259d6368baac3a313d2f`
+
+> ⚠️ Dual SO-102 로봇을 등록한 PC 에서는 0.2.0 이하로 되돌리지 마세요 — 옛 버전은 그 로봇을 SO-101 로 잘못 봅니다.
+
+Windows 최신은 [v0.6.0-0.1.7](https://github.com/roboseasy/physical-labs-app-deploy/releases/tag/v0.6.0-0.1.7) 입니다 (이번 릴리즈 내용 미포함).
+
+사용 설명서: https://roboseasy.ai/docs/physical-labs
+
+---
+
 # Physical Labs v0.6.0-0.2.2 (Linux) — 2026-11-29
 
 ### 새 기능
