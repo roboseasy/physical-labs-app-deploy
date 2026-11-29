@@ -1,12 +1,12 @@
-> ## 🆕 최신 Linux 릴리즈: [v0.6.0-0.2.1](https://github.com/roboseasy/physical-labs-app-deploy/releases/tag/v0.6.0-0.2.1) (2026-11-23)
+> ## 🆕 최신 Linux 릴리즈: [v0.6.0-0.2.2](https://github.com/roboseasy/physical-labs-app-deploy/releases/tag/v0.6.0-0.2.2) (2026-11-29)
 >
 > ```bash
-> wget https://github.com/roboseasy/physical-labs-app-deploy/releases/download/v0.6.0-0.2.1/physical-labs_0.6.0-0.2.1_amd64.deb
-> sudo apt install ./physical-labs_0.6.0-0.2.1_amd64.deb
+> wget https://github.com/roboseasy/physical-labs-app-deploy/releases/download/v0.6.0-0.2.2/physical-labs_0.6.0-0.2.2_amd64.deb
+> sudo apt install ./physical-labs_0.6.0-0.2.2_amd64.deb
 > ```
-> **워크스페이스 "물류지능화"** (블록을 이어 만드는 흐름 — 새 A-Go), **Dual SO-102 기종 추가**, **YOLO-ACT 수집 · 학습 · 추론**, **클라우드 GPU 학습**, **학습 조기 종료 · 재개 수정**.
+> **SO-102 엔드이펙터 탭**, **Dual SO-102 로봇 설정(호스트 실행 · 카메라 · Pi 장치 지정)**, **모션 녹화에 카메라 장면**, **물류지능화 — ACT 바퀴 몰기 · 자율주행 켠 채 팔 모션**, **LeKiwi 로봇 설정 정리**.
 > 자세한 내용은 [RELEASE_NOTES.md](RELEASE_NOTES.md). 사용 설명서: https://roboseasy.ai/docs/physical-labs
-> SHA256 `81a8f96979c84f749abe55d28574471758a94c818db46cb134326f12244379cf`.
+> SHA256 `139fb0268edc138906eddbedf9b2c2d08d80981fe0cfaa5dedad489ec040bc17`.
 > Windows 최신은 [v0.6.0-0.1.7](https://github.com/roboseasy/physical-labs-app-deploy/releases/tag/v0.6.0-0.1.7) (2026-10-22) —
 > [physical-labs-setup_0.6.0-0.1.7_win64.exe](https://github.com/roboseasy/physical-labs-app-deploy/releases/download/v0.6.0-0.1.7/physical-labs-setup_0.6.0-0.1.7_win64.exe),
 > SHA256 `7988c028ba155571284f5212d20f77d3f8e716fcdbb8269b898967f2cff6a775`.
