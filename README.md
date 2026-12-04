@@ -1,12 +1,12 @@
-> ## 🆕 최신 Linux 릴리즈: [v0.6.0-0.2.4](https://github.com/roboseasy/physical-labs-app-deploy/releases/tag/v0.6.0-0.2.4) (2026-12-01)
+> ## 🆕 최신 Linux 릴리즈: [v0.6.0-0.2.5](https://github.com/roboseasy/physical-labs-app-deploy/releases/tag/v0.6.0-0.2.5) (2026-12-04)
 >
 > ```bash
-> wget https://github.com/roboseasy/physical-labs-app-deploy/releases/download/v0.6.0-0.2.4/physical-labs_0.6.0-0.2.4_amd64.deb
-> sudo apt install ./physical-labs_0.6.0-0.2.4_amd64.deb
+> wget https://github.com/roboseasy/physical-labs-app-deploy/releases/download/v0.6.0-0.2.5/physical-labs_0.6.0-0.2.5_amd64.deb
+> sudo apt install ./physical-labs_0.6.0-0.2.5_amd64.deb
 > ```
-> **물류지능화 기초 예제 9개 (1.1 ~ 5.2 — 정렬 · 이동 · N번 왕복 · 모션 · 3층 렉 채우기)**, **[■ 로봇 끄기] 에서 [자율주행 끄기] 로 바로 끄기**.
+> **Dual SO-102 로봇 설정 화면 개편 (리더 · 팔로워 움직임 표시 · 팔로워 좌우 바꾸기 · 카메라를 맨 아래로)**, **팔로워 보정이 사라지던 문제 수정**.
 > 자세한 내용은 [RELEASE_NOTES.md](RELEASE_NOTES.md). 사용 설명서: https://roboseasy.ai/docs/physical-labs
-> SHA256 `3ad16a919066fc73b9e1fbba6aff86709bf1246c512105b6e4fc169c1d159a02`.
+> SHA256 `bb2fa0cb67e43a883dc51f4aa64268bf234f4633cddb8320e2ced77520f3f201`.
 > Windows 최신은 [v0.6.0-0.1.7](https://github.com/roboseasy/physical-labs-app-deploy/releases/tag/v0.6.0-0.1.7) (2026-10-22) —
 > [physical-labs-setup_0.6.0-0.1.7_win64.exe](https://github.com/roboseasy/physical-labs-app-deploy/releases/download/v0.6.0-0.1.7/physical-labs-setup_0.6.0-0.1.7_win64.exe),
 > SHA256 `7988c028ba155571284f5212d20f77d3f8e716fcdbb8269b898967f2cff6a775`.
